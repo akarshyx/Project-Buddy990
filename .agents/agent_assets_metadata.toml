@@ -1,0 +1,16 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "HrnQEtFC7mHlmgupo9Ys9"
+uri = "file://attached_assets/coinflip_sticker_transparent.webm"
+type = "video"
+title = "Transparent coin flip animated sticker"
+description = "512×512 VP9 WebM with transparent background, made from your two coin photos."
+
+[[outputs]]
+id = "svJKfJ1m-l6RujoUe0fsA"
+uri = "file://attached_assets/coinflip_sticker_preview.mp4"
+type = "video"
+title = "Coin flip sticker preview"
+description = "MP4 preview of the transparent coin flip animation on a soft mint background."
