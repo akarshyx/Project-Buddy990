@@ -1,0 +1,2 @@
+- [Fragment API session](fragment-api.md) — hash from ajInit({apiUrl:"/api?hash=XXX"}) in page HTML; cache 20min; searchAuctions works for both usernames and numbers
+- [Bot crash: empty text](wizard-crash.md) — Telegram rejects U+200B zero-width space as "text must be non-empty"; use "." or descriptive text + delete
